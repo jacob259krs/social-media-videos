@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large media exports (keep the repo light — store finished videos elsewhere)
+*.mp4
+*.mov
+*.avi
+
+# Editor
+.vscode/
+.idea/
